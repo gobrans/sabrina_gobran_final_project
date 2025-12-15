@@ -1,0 +1,13 @@
+﻿vegetation,event,count
+grass,release,12
+grass,capture,43
+juniper,release,7
+juniper,capture,1
+litter,release,10
+litter,capture,12
+shrub,release,14
+shrub,capture,4
+bare,release,13
+bare,capture,0
+sapling,release,4
+sapling,capture,0
